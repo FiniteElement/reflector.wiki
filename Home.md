@@ -11,11 +11,11 @@ Reflector gives you simple access to members, methods and properties via string 
 
 ### Creating root reflector object:
 
-    var root = Reflector.CreateRootReflector<YourClass>();
+    IReflector root = Reflector.CreateRootReflector<YourClass>();
 
 from already created instance:
 
-    var root = Reflector.CreateRootReflector(YourInstanceOfYourClass);
+    IReflector root = Reflector.CreateRootReflector(YourInstanceOfYourClass);
 
 ### Members:
 
