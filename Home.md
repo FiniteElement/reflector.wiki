@@ -39,4 +39,4 @@ with parameters:
 
 ## What?
 
-Reflector is a simple wrapper class of typical access patterns that are generally used in .NET reflection programming.
+Reflector is a simple wrapper class over the typical access patterns that are generally used in .NET reflection programming.
