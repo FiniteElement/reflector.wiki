@@ -7,7 +7,7 @@ Programming of .NET reflection with this approach is more straightforward for me
 
 ## How?
 
-Reflector gives you simple access to members, methods and properties via string indexers.
+Reflector gives you simple access to members, methods, and properties via string indexers.
 
 ### Creating root reflector object:
 
@@ -39,4 +39,4 @@ with parameters:
 
 ## What?
 
-Reflector is a simple wrapper class over the typical access patterns that are generally used in .NET reflection programming.
+Reflector simplifies using .NET reflection.
