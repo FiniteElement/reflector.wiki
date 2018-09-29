@@ -3,7 +3,7 @@ Welcome to the reflector wiki!
 
 ## Why?
 
-Programming .NET reflection with this approach is more straightforward for me and I hope it is for others.
+Programming of .NET reflection with this approach is more straightforward for me and I hope it is for you.
 
 ## How?
 
@@ -15,7 +15,7 @@ Reflector gives you simple access to members, methods and properties via string 
 
 from already created instance:
 
-    IReflector root = Reflector.CreateRootReflector(YourInstanceOfYourClass);
+    IReflector root = Reflector.CreateRootReflector(InstanceOfYourClass);
 
 ### Members:
 
